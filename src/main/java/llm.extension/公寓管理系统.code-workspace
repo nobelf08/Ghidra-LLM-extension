@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../../.."
+		},
+		{
+			"path": "../../../../../../../Downloads/ghidra_11.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts"
+		},
+		{
+			"path": "../../../../../../../ghidra_scripts"
+		},
+		{
+			"path": "../../../../../../../Downloads/bined-ghidra-extension"
+		}
+	],
+	"settings": {}
+}
